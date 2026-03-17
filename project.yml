@@ -45,7 +45,6 @@ targets:
       properties:
         NSExtension:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
-          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).WidgetPulseWidgetBundle
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.ryankaya.widgetpulse.widget
